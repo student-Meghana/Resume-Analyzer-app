@@ -1,0 +1,7 @@
+{
+  "name": "Resume analyzer app",
+  "description": "An advanced AI-powered career assistant that analyzes resumes for maximum impact and generates tailored interview questions to help you land your dream job.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
